@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  text-align: center;
+}
+h1 {
+  margin: 20px;
+}
+.filter-buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  background: #008cba;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+.filter-buttons button:hover {
+  background: #005f5f;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+.image-box {
+  overflow: hidden;
+  border-radius: 10px;
+}
+.image-box img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.image-box img:hover {
+  transform: scale(1.1);
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+}
+.lightbox-content {
+  margin-top: 5%;
+  max-width: 90%;
+  max-height: 80%;
+}
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+.lightbox-nav {
+  margin-top: 20px;
+}
+.lightbox-nav button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 0 10px;
+  background: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.lightbox-nav button:hover {
+  background: #ccc;
+}
+
+@media (max-width: 600px) {
+  .lightbox-content {
+    margin-top: 20%;
+  }
+}

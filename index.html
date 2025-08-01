@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>My Image Gallery</h1>
+
+  <!-- Filters -->
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <div class="image-box nature">
+      <img src="nature1.jpg" alt="Nature 1" onclick="openLightbox(this.src)" />
+    </div>
+    <div class="image-box city">
+      <img src="city1.jpg" alt="City 1" onclick="openLightbox(this.src)" />
+    </div>
+    <div class="image-box nature">
+      <img src="nature2.webp" alt="Nature 2" onclick="openLightbox(this.src)" />
+    </div>
+    <div class="image-box city">
+      <img src="city2.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+    <div class="image-box city">
+      <img src="nature3.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="city3.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="nature4.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="city5.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="nature5.webp" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="city7.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="city2.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+    <div class="image-box city">
+      <img src="city8.avif" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+    <div class="image-box city">
+      <img src="nature2.webp" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="nature1.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    <div class="image-box city">
+      <img src="city6.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+    <div class="image-box city">
+      <img src="city7.jpg" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+    <div class="image-box city">
+      <img src="city8.avif" alt="City 2" onclick="openLightbox(this.src)" />
+    </div>
+
+
+    
+
+
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+    <div class="lightbox-nav">
+      <button onclick="navigate(-1)">❮ Prev</button>
+      <button onclick="navigate(1)">Next ❯</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
